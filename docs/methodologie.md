@@ -7,7 +7,7 @@ Maak hierbij gebruik van een zelf gemaakte afbeelding om je tijdlijn weer te gev
 
 Op deze tijdlijn moeten minimaal
 1. een *tijdsindicatie* te zien zijn (e.g. maanden of kwartalen),
-2. moeten *fasen* te zien zijn (gekoppeld aan doelstellingen van die fase, wat je wilde bereiken)  en
+2. moeten *fasen* te zien zijn (gekoppeld aan doelstellingen van die fase, wat je wilde bereiken ==moeten we nog doen==)   en
 3. moeten *activiteiten* te zien zijn (uitgevoerde *analyses* en *onderzoeksmethoden*, inclusief N voor de steekproefgrootte, vb. *user testing (N=5)* wanneer je een test uitvoerde bij 5 personen).
 
 Bekijk zeker ook eens [voorbeelden van eerdere jaren](https://github.com/basbaccarne/human-centered-design) 
