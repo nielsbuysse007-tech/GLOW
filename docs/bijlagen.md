@@ -4,13 +4,9 @@
 
 ## Discovery
 
-* Literatuuronderzoek (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
-    
-* Interviews (N=x)
-  * [Protocol](url)
-  * [Rapport](url)
+* Interviews (N=6), literatuurstudie (N=35) en benchmark (N=14)
+  * [Protocol](../reports%20and%20protocols/discovery/PROTOCOL%20DISCOVERY.pdf)
+  * [Rapport](../reports%20and%20protocols/discovery/RAPPORT%20DISCOVERY.pdf)
     
 ## Definition
 
