@@ -1,2 +1,3 @@
-Use this folder to share code on small tests: making a led burn, detecting a signal, ... this allows you to find this back easily later and share it with others.
-Use this readme file to describe these tests.
+# Technische tests
+
+Hier komen kleine technische proeven, zoals een sensor uitlezen of een led laten branden. In semester 1 staan er nog geen aparte proeven. De code van de gebruikerstests vind je in [`src`](../src/README.md).

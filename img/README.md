@@ -1,13 +1,11 @@
-use this folder to story the media files you show in your report you can show them using, e.g.
+# Afbeeldingen
 
-```
-<p align="left">
-  <img src="img/prototype1" width="32%">
-  <img src="img/prototype2" width="32%">
-  <img src="imgprototype2" width="32%">
-</p>
-```
+| Map | Inhoud |
+|:---|:---|
+| `discovery` | Proces, probleemmatrix en user models |
+| `schetsen` | Schetsen uit de ideation |
+| `wave 1` | Opstelling van de vier prototypes |
+| `wave2` | Opstelling, bedieningen en schermen van de app |
+| `definition` | Grafieken en schema's op de Definition-pagina |
 
-- ❗Make sure you have asked for permission when you show persons
-- ❗If it's not needed to show the faces of people (camera angle or blur), prefer this.
-- 💡Animated gifs can be used to show animations.    
+De foto's in de user models zijn met AI gemaakt. Deelnemers zijn niet herkenbaar in beeld.

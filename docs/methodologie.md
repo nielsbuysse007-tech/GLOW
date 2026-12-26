@@ -1,42 +1,34 @@
 [← Terug naar hoofdpagina](../README.md)
+
 # Methodologie
-Max 400 woorden.   
-Beschrijf je methodologie (voor sem 1, enkel SEM1, zie les methodologie).    
-   
-Maak hierbij gebruik van een zelf gemaakte afbeelding om je tijdlijn weer te geven. Besteed hier voldoende aandacht aan. Dit is de kapstok van je project.   
 
-Op deze tijdlijn moeten minimaal
-1. een *tijdsindicatie* te zien zijn (e.g. maanden of kwartalen),
-2. moeten *fasen* te zien zijn (gekoppeld aan doelstellingen van die fase, wat je wilde bereiken ==moeten we nog doen==)   en
-3. moeten *activiteiten* te zien zijn (uitgevoerde *analyses* en *onderzoeksmethoden*, inclusief N voor de steekproefgrootte, vb. *user testing (N=5)* wanneer je een test uitvoerde bij 5 personen).
-
-Bekijk zeker ook eens [voorbeelden van eerdere jaren](https://github.com/basbaccarne/human-centered-design) 
-(voor SEM1 betreft dit uiteraard slechts de helft van deze visualisaties). We bouwen hier in het tweede semester op verder.   
-
-
-Neem hier ook een tijdlijn in op waarin we de evoluties van de prototypes kunnen zien.   
-
-[← Introductie](introductie.md) · [Discovery →](discovery.md)   
+Het project volgt het double diamond-model. Deze pagina toont het eerste semester: Discovery en Definition. Develop volgt in het tweede semester.
 
 <p align="center">
-  <img src="../img/Methodologie (zonder fotos).jpg" width="100%">
+  <img src="../img/Methodologie (zonder fotos).jpg" alt="Tijdlijn van het project volgens het double diamond-model" width="100%">
 </p>
 
-Met prototypes:
+| Fase | Periode | Doel | Activiteiten |
+|:---|:---|:---|:---|
+| **Discovery** | Oktober | De problemen aan het bureau begrijpen en er één kiezen | Interviews (N=6), literatuurstudie (N=35), benchmark (N=14) |
+| **Definition, wave 1** | November | De beste productvorm vinden | Ideation, 4 prototypes, concept testing (N=6) |
+| **Definition, wave 2** | December | De lichtpatronen en de bediening kiezen | Ideation, prototype met 6 patronen en 6 bedieningen, concept testing (N=8) |
+
+## Evolutie van de prototypes
 <p align="center">
-  <img src="../img/Methodologie (met fotos).jpg" width="100%">
+  <img src="../img/Methodologie (met fotos).jpg" alt="Dezelfde tijdlijn met foto's van schetsen en prototypes" width="100%">
 </p>
-
-De methodologie van het project GLOW volgt het double diamond model.
 
 ## Discovery
-TEKSTTEKSTTEKSTTEKSTTEKSTTEKSTTEKSTTEKSTTEKST
+Niels en Ruben onderzochten elk apart welke problemen bureauwerkers ervaren en legden hun resultaten daarna samen. De interviews brachten de problemen in kaart, de literatuur zocht naar oorzaken en de benchmark toonde wat er al bestaat. Een probleemmatrix hielp om te kiezen. Daaruit kwamen één how might we en twee concepten, waarvan er één verder ging. [Lees meer over de Discovery →](discovery.md)
 
 ## Definition
-In de eerste Ideation werd een te grote sprong gemaakt naar de vormgeving van GLOW. Er werd dan wel snel een pivot point genomen naar wave 1. De ideeën die opgedaan werden vóór wave 1 zijn echter niet verloren en kunnen nog een waarde hebben in de Develop fase in het tweede semester.
+In de eerste ideation maakten we een te grote sprong: we ontwierpen al de vormgeving van Glow, terwijl het producttype nog niet vastlag. Daarom namen we een stap terug. De eerste schetsen gaan niet verloren en kunnen nog van pas komen in Develop.
 
 ### Wave 1
-Wave 1 start vanuit een nieuwe ideatie waar het concept uit de eerste pitch opnieuw wordt open getrokken. Er zijn 4 nieuwe concepten die hieruit voortvloeien en die moeten afgetoest worden bij het doelpubliek om aanames te kunnen valideren en cognitive bias te vermijden. Elk concept wordt geprototyped en afgetoetst volgens eenzelfde concept testing protocol (N=6). Volgens het rapport van het uitgevoerde protocol bleek dat het concept waarbij licht geïntegreerd zit in een muismat het beste scoorde.
+Een nieuwe ideation trok het concept uit de pitch weer open. Daaruit kwamen vier productvormen. Elke vorm werd als prototype gebouwd en volgens hetzelfde protocol getest, zodat we onze aannames konden toetsen bij de doelgroep. De muismat met licht scoorde het best.
 
 ### Wave 2
-Het concept met de muismat was nog heel ruw in de eerste wave. Het is belangrijk dat GLOW zo weinig mogelijke frictie ervaart tijdens het gebruiken ervan. De gap tussen mens en product moet zo nauw mogelijk gemaakt worden. Om dat zo goed mogelijk te doen worden verschillende manier van interacties en feedback bedacht die het product mógelijks zouden kunnen. Deze nieuwe concepten worden opnieuw afgetoetst bij de gebruiker volgens een concept testing protocol (N=8). Dit onderzoeksrapport biedt een duidelijkere richting voor welke interacties en feedback intuïtief moeten aanvoelen.
+De muismat was nog heel ruw. In wave 2 onderzochten we hoe Glow informatie toont en hoe je het bedient, met zo weinig mogelijk frictie. We testten zes lichtpatronen en zes bedieningen, opnieuw volgens een vast protocol. Dat gaf een duidelijke richting voor de volgende fase. [Lees meer over de Definition →](definition.md)
+
+[← Introductie](introductie.md) · [Discovery →](discovery.md)
