@@ -13,6 +13,7 @@
 * User testing wave 1 (N=6)
   * [Protocol](../reports%20and%20protocols/define%20wave%201/PROTOCOL%20DEFINITION%20WAVE%201.pdf)
   * [Rapport](../reports%20and%20protocols/define%20wave%201/RAPPORT%20DEFINITION%20WAVE%201.pdf)
+  * [Data-analyse (Excel)](../reports%20and%20protocols/define%20wave%201/DATA%20DEFINITION%20WAVE%201.xlsx)
   * [Code](../src/README.md)
 
 * User testing wave 2 (N=8)
